@@ -1,6 +1,5 @@
-# Popular-Google-Play-Games
-Predicting successful (or highly ranked) Google Play games
 # 🎮 Predicting Mobile Game Success on Google Play
+Predicting successful (or highly ranked) Google Play games
 
 ## 📱 About the Project
 
